@@ -1362,7 +1362,7 @@
       <img src="assets/logo.png" alt="마이폴학교 MY PAUL SCHOOL" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
       <span style="display:none;color:var(--navy);font-size:1.1rem;font-weight:900">마이<span style="color:#1a9d4a">폴</span>학교</span>
     </div>
-    <div class="header-notice">입학설명회 12월 12일 14:00 ~ 16:30 <span class="u">· 신청 마감 임박</span></div>
+    <div class="header-notice">입학설명회 1월 9일 14:00 ~ 16:30 <span class="u">· 신청 마감 임박</span></div>
   </header>
 
   <!-- ===== HERO ===== -->
@@ -1930,14 +1930,14 @@
       <div class="schedule-cards">
         <div class="schedule-card reveal delay-1">
           <div class="schedule-date">
-            <div class="schedule-month">Dec</div>
-            <div class="schedule-day">12</div>
+            <div class="schedule-month">Jan</div>
+            <div class="schedule-day">9</div>
           </div>
           <div class="schedule-info">
-            <div class="schedule-title">12월 오프라인 설명회</div>
-            <div class="schedule-detail">12월 12일 오후 2시</div>
+            <div class="schedule-title">1월 오프라인 설명회</div>
+            <div class="schedule-detail">1월 9일(토) 오후 2시 · <a href="https://link24.kr/8IwYEcD" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">대화빌딩 델피노홀</a></div>
           </div>
-          <div class="schedule-spots">🔥 잔여<br>12석</div>
+          <div class="schedule-spots">🔥 잔여<br>15석</div>
         </div>
       </div>
 
@@ -1968,7 +1968,7 @@
 
   <!-- FLOATING CTA -->
   <div class="float-cta" id="floatCta">
-    <div class="float-cta-label"><strong>🔥 12월 오프라인 설명회 잔여 17석</strong> — 이름과 연락처만 남겨주세요</div>
+    <div class="float-cta-label"><strong>🔥 1월 오프라인 설명회 잔여 15석</strong> — 이름과 연락처만 남겨주세요</div>
     <form class="float-form" id="floatForm" onsubmit="handleFloatSubmit(event)">
       <input class="float-input" type="text" id="floatName" placeholder="학생 이름" required autocomplete="name" />
       <input class="float-input" type="tel" id="floatPhone" placeholder="문의 연락처" required autocomplete="tel" inputmode="tel" />
@@ -2022,16 +2022,16 @@
             <label class="form-label">희망 설명회 일정 <span>*</span></label>
             <div class="form-radio-group">
               <label class="form-radio-label">
-                <input type="radio" name="schedule" value="5월3일_온라인" required />
-                12월 12일 (토) 오후 2시 — 온라인 ZOOM
+                <input type="radio" name="schedule" value="1월9일_온라인" required />
+                1월 9일 (토) 오후 2시 — 온라인 ZOOM
               </label>
               <label class="form-radio-label">
-                <input type="radio" name="schedule" value="5월17일_오프라인" />
-                12월 12일 (토) 오후 2시 — 오프라인 (학교 방문)
+                <input type="radio" name="schedule" value="1월9일_오프라인" />
+                1월 9일 (토) 오후 2시 — 오프라인 (대화빌딩 델피노홀)
               </label>
               <label class="form-radio-label">
-                <input type="radio" name="schedule" value="6월_추후" />
-                6월 이후 — 추후 일정 안내 받기
+                <input type="radio" name="schedule" value="다음기수_추후" />
+                다음 기수 — 추후 일정 안내 받기
               </label>
             </div>
           </div>
@@ -2132,10 +2132,10 @@
         document.getElementById('floatForm').style.display = 'none';
         document.getElementById('floatSuccess').style.display = 'block';
         document.querySelectorAll('.schedule-spots').forEach(function(el) {
-          el.innerHTML = '🔥 잔여<br>11석';
+          el.innerHTML = '🔥 잔여<br>14석';
         });
         const label = document.querySelector('.float-cta-label strong');
-        if (label) label.textContent = '🔥 12월 오프라인 설명회 잔여 17석';
+        if (label) label.textContent = '🔥 1월 오프라인 설명회 잔여 14석';
       });
     }
     /* ===== INTERSECTION OBSERVER — SCROLL ANIMATIONS ===== */
