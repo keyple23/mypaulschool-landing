@@ -694,7 +694,7 @@ footer .cert{color:#8a6a2e;font-weight:800;margin-top:6px}
     <div class="event-card reveal">
       <div class="date-box"><small>JAN</small><b>9</b></div>
       <div><h3>1월 오프라인 설명회</h3><p>1월 9일 14:00 ~ 16:30 · 대화빌딩 델피노홀</p></div>
-      <div class="seats"><small>잔여</small><b>15석</b></div>
+      <div class="seats"><small>마감</small><b>임박</b></div>
     </div>
 
   </div>
@@ -722,7 +722,7 @@ footer .cert{color:#8a6a2e;font-weight:800;margin-top:6px}
 <!-- FLOATING CTA -->
   <div class="float-cta" id="floatCta">
     <button class="float-close" type="button" id="floatClose" aria-label="닫기">✕</button>
-    <div class="float-cta-label"><strong>🔥 1월 오프라인 설명회 잔여 15석</strong> — 이름과 연락처만 남겨주세요</div>
+    <div class="float-cta-label"><strong>🔥 1월 오프라인 설명회 마감 임박</strong> — 이름과 연락처만 남겨주세요</div>
     <form class="float-form" id="floatForm" onsubmit="handleFloatSubmit(event)">
       <input class="float-input" type="text" id="floatName" placeholder="학생 이름" required autocomplete="name" />
       <input class="float-input" type="tel" id="floatPhone" placeholder="문의 연락처" required autocomplete="tel" inputmode="tel" />
@@ -892,10 +892,10 @@ footer .cert{color:#8a6a2e;font-weight:800;margin-top:6px}
         document.getElementById('floatForm').style.display = 'none';
         document.getElementById('floatSuccess').style.display = 'block';
         document.querySelectorAll('.schedule-spots').forEach(function(el) {
-          el.innerHTML = '🔥 잔여<br>14석';
+          el.innerHTML = '🔥 마감<br>임박';
         });
         const label = document.querySelector('.float-cta-label strong');
-        if (label) label.textContent = '🔥 1월 오프라인 설명회 잔여 14석';
+        if (label) label.textContent = '🔥 1월 오프라인 설명회 마감 임박';
       });
     }
     /* ===== INTERSECTION OBSERVER — SCROLL ANIMATIONS ===== */
@@ -1052,7 +1052,7 @@ footer .cert{color:#8a6a2e;font-weight:800;margin-top:6px}
       });
       var succ=document.getElementById('floatSuccess');
       new MutationObserver(function(){
-        if(succ.style.display==='block'){var s=document.querySelector('.seats b'); if(s)s.textContent='14석';}
+        if(succ.style.display==='block'){var s=document.querySelector('.seats b'); if(s)s.textContent='임박';}
       }).observe(succ,{attributes:true,attributeFilter:['style']});
       /* 홈페이지 팝업 등에서 ?apply=open 으로 들어오면 신청 모달 자동 오픈 */
       if(new URLSearchParams(location.search).get('apply')==='open'){ openModal('apply_open'); }
