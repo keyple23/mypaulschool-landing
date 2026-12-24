@@ -1071,6 +1071,8 @@ footer .cert{color:#8a6a2e;font-weight:800;margin-top:6px}
       new MutationObserver(function(){
         if(succ.style.display==='block'){var s=document.querySelector('.seats b'); if(s)s.textContent='14석';}
       }).observe(succ,{attributes:true,attributeFilter:['style']});
+      /* 홈페이지 팝업 등에서 ?apply=open 으로 들어오면 신청 모달 자동 오픈 */
+      if(new URLSearchParams(location.search).get('apply')==='open'){ openModal('apply_open'); }
     })();
   </script>
 </body>
